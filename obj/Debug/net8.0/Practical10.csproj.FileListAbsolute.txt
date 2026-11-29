@@ -1,0 +1,162 @@
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\appsettings.json
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\Practical10.staticwebassets.endpoints.json
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\Practical10.exe
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\Practical10.deps.json
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\Practical10.runtimeconfig.json
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\Practical10.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\Practical10.pdb
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\riya\.net\Practical10\obj\Debug\net8.0\Practical10.csproj.AssemblyReference.cache
+C:\Users\riya\.net\Practical10\obj\Debug\net8.0\Practical10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\riya\.net\Practical10\obj\Debug\net8.0\Practical10.AssemblyInfoInputs.cache
+C:\Users\riya\.net\Practical10\obj\Debug\net8.0\Practical10.AssemblyInfo.cs
+C:\Users\riya\.net\Practical10\obj\Debug\net8.0\Practical10.csproj.CoreCompileInputs.cache
+C:\Users\riya\.net\Practical10\obj\Debug\net8.0\Practical10.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\riya\.net\Practical10\obj\Debug\net8.0\Practical10.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\riya\.net\Practical10\obj\Debug\net8.0\Practical10.sourcelink.json
+C:\Users\riya\.net\Practical10\obj\Debug\net8.0\scopedcss\bundle\Practical10.styles.css
+C:\Users\riya\.net\Practical10\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\riya\.net\Practical10\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\riya\.net\Practical10\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\riya\.net\Practical10\obj\Debug\net8.0\staticwebassets\msbuild.Practical10.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\riya\.net\Practical10\obj\Debug\net8.0\staticwebassets\msbuild.Practical10.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\riya\.net\Practical10\obj\Debug\net8.0\staticwebassets\msbuild.build.Practical10.props
+C:\Users\riya\.net\Practical10\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Practical10.props
+C:\Users\riya\.net\Practical10\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Practical10.props
+C:\Users\riya\.net\Practical10\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\riya\.net\Practical10\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\riya\.net\Practical10\obj\Debug\net8.0\Practica.F1D8BE02.Up2Date
+C:\Users\riya\.net\Practical10\obj\Debug\net8.0\Practical10.dll
+C:\Users\riya\.net\Practical10\obj\Debug\net8.0\refint\Practical10.dll
+C:\Users\riya\.net\Practical10\obj\Debug\net8.0\Practical10.pdb
+C:\Users\riya\.net\Practical10\obj\Debug\net8.0\Practical10.genruntimeconfig.cache
+C:\Users\riya\.net\Practical10\obj\Debug\net8.0\ref\Practical10.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\riya\.net\Practical10\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\appsettings.Development.json
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\appsettings.json
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\Practical10.staticwebassets.runtime.json
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\Practical10.staticwebassets.endpoints.json
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\Practical10.exe
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\Practical10.deps.json
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\Practical10.runtimeconfig.json
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\Practical10.runtimeconfig.dev.json
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\Practical10.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\Practical10.pdb
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\Microsoft.Bcl.Cryptography.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\Microsoft.Data.SqlClient.Internal.Logging.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\cs\Microsoft.Data.SqlClient.resources.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\pl\Microsoft.Data.SqlClient.resources.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\tr\Microsoft.Data.SqlClient.resources.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\obj\Debug\net8.0\Practical10.csproj.AssemblyReference.cache
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\obj\Debug\net8.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\obj\Debug\net8.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\obj\Debug\net8.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\obj\Debug\net8.0\HotReload\browser-tools-key.public.json
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\obj\Debug\net8.0\HotReload\browser-tools-key.private.json
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\obj\Debug\net8.0\Practical10.GeneratedMSBuildEditorConfig.editorconfig
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\obj\Debug\net8.0\Practical10.AssemblyInfoInputs.cache
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\obj\Debug\net8.0\Practical10.AssemblyInfo.cs
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\obj\Debug\net8.0\Practical10.csproj.CoreCompileInputs.cache
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\obj\Debug\net8.0\Practical10.MvcApplicationPartsAssemblyInfo.cs
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\obj\Debug\net8.0\Practical10.MvcApplicationPartsAssemblyInfo.cache
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\obj\Debug\net8.0\jsmodules\jsmodules.build.manifest.json
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\obj\Debug\net8.0\scopedcss\scopedcss.cache
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\obj\Debug\net8.0\scopedcss\bundle\Practical10.styles.css
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\obj\Debug\net8.0\staticwebassets.build.json
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\obj\Debug\net8.0\staticwebassets.development.json
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\obj\Debug\net8.0\swae.build.ex.cache
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\obj\Debug\net8.0\Practica.F1D8BE02.Up2Date
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\obj\Debug\net8.0\Practical10.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\obj\Debug\net8.0\refint\Practical10.dll
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\obj\Debug\net8.0\Practical10.pdb
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\obj\Debug\net8.0\Practical10.genruntimeconfig.cache
+D:\MARWADI UNIVERSITY\Computer Science and Engineering\Semester 5\.NET TECHNOLOGIES\Practical10\obj\Debug\net8.0\ref\Practical10.dll
